@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">SouzaLabz — Things are changing</title>
+  <desc id="description">A quiet, deep-space SouzaLabz title card.</desc>
+  <defs>
+    <radialGradient id="atmosphere" cx="0" cy="0" r="1" gradientTransform="translate(893 210) rotate(140) scale(590 350)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7099b8" stop-opacity=".19"/>
+      <stop offset=".55" stop-color="#26394a" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#030407" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="70" y1="0" x2="1130" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9e9f5" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#d9e9f5" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#030407"/>
+  <rect width="1200" height="630" fill="url(#atmosphere)"/>
+  <g fill="#dbe8f2">
+    <circle cx="104" cy="124" r="1" opacity=".44"/>
+    <circle cx="228" cy="62" r=".8" opacity=".28"/>
+    <circle cx="412" cy="154" r="1.2" opacity=".35"/>
+    <circle cx="577" cy="83" r=".7" opacity=".4"/>
+    <circle cx="733" cy="138" r="1" opacity=".25"/>
+    <circle cx="972" cy="73" r="1.1" opacity=".35"/>
+    <circle cx="1098" cy="181" r=".8" opacity=".3"/>
+    <circle cx="164" cy="492" r=".9" opacity=".22"/>
+    <circle cx="521" cy="555" r="1" opacity=".28"/>
+    <circle cx="816" cy="483" r=".7" opacity=".3"/>
+    <circle cx="1071" cy="535" r="1" opacity=".24"/>
+  </g>
+  <g transform="translate(40 12) scale(.19)" fill="#f9f9f9">
+    <path d="m203.786 208.23-.114 3.06 136.998 21.499-46.737 80.851-226.12 37.449 31.852-49.237 157.475-27.09 2.381-3.691-141.043-20.719 47.868-77.338 207.248-34.055-29.292 46.379z"/>
+    <path d="m212.652 344.235 67.932-11.54-70.255 131.292 155.461-21.337-59.441 54.142-191.604 27.943z"/>
+    <path d="m571.162 535.062 31.185-44.575-187.111 12.797 211.602-163.722-257.701 29.575-40.338 47.032 138.639-15.254-209.398 157.366z"/>
+    <path d="m580.964 324.145 28.267-46.48-185.907 24.751 200.683-176.935-255.278 46.015-37.243 49.518 137.377-24.099-198.892 170.451z"/>
+  </g>
+  <text x="184" y="84" fill="#dce5ec" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="4">OPEN SOURCE EUC DESIGN</text>
+  <text x="66" y="350" fill="#f4f6f8" font-family="Helvetica Neue, Arial, sans-serif" font-size="145" font-weight="700" letter-spacing="-11">SOUZALABZ</text>
+  <rect x="70" y="433" width="1060" height="1" fill="url(#rule)"/>
+  <text x="70" y="491" fill="#c8d3dc" font-family="Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="-.8">THINGS ARE CHANGING.</text>
+  <text x="1130" y="491" fill="#9aabb8" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3" text-anchor="end">NEXT PHASE / 2026</text>
+</svg>
