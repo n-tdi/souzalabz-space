@@ -1,4 +1,4 @@
-# SouzaLabz
+# SouzaLabz space
 
 A cinematic, single-page holding site for the next phase of SouzaLabz. The experience uses a restrained CSS-rendered space environment, scroll-linked depth, and an intentionally quiet destination section.
 
